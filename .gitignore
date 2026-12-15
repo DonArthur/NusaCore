@@ -1,0 +1,23 @@
+#.NET
+bin/
+obj/
+*.user
+.vs/
+TestResults/
+.artifacts/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+
+# Local secrets /config
+.env
+.env.local
+appsettings.Local.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
